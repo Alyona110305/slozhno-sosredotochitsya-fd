@@ -11,10 +11,14 @@
 }
 
 .header {
-  block-size: minmax(768px, 100vh);
+  position: relative;
+  block-size: 100vh;
+  min-block-size: 41.75rem;
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: 1fr 1fr 1fr;
+  align-content: baseline;
+  margin-bottom: 3.75rem;
 }
 
 .rec-badge {
@@ -22,9 +26,10 @@
   gap: 0.625rem;
   position: absolute;
   justify-self: end;
-  margin: 20px 13px 0 0;
   color: #FF0070;
   font-size: 1.125rem;
+  top: 1.25rem;
+  right: 1.25rem;
   font-family: 'IBM Plex mono', sans-serif;
 }
 
@@ -37,6 +42,7 @@
   block-size: 9px;
   border-radius: 50%;
   box-shadow: 0 0 4px 2px;
+  margin: 0.3125rem  0.5625rem 0 0;
   background-color: #FF0070;
 }
 
@@ -63,20 +69,230 @@
   border-width: 1px 1px 0 0;
 }
 
-.header__title {
+.title {
+  --accent-color: #FF0070;
   color: #DB00FF;
   font-family: 'IBM Plex mono', sans-serif;
   font-size: var(--header__title-font);
-  text-shadow: 4px 4px 0 var(--accent-color);
   line-height: 82.5%;
-  justify-self: center;
   font-weight: bold;
-  grid-row: span 2;
+  text-transform: lowercase;
+}
+
+.header__title {
+  --justify-self__header-title: flex-start;
+  text-shadow: 4px 4px 0 var(--accent-color);
+  grid-row: 2;
+  justify-self: var(--justify-self__header-title);
+}
+
+.header__paragraf {
+  grid-row: 3;
+  align-self: center;
+  max-width: 100%
+}
+
+.title-decor {
+  --title__decor-bg: #FF0070;
+  --title__decor-color_text: #000028;
+  background-color: var(--title__decor-bg);
+  color: var(--title__decor-color_text);
+  font: normal bold 1.125rem/130% 'IBM Plex mono', sans-serif;
+  flex-wrap: wrap;
+}
+
+.header__theme-menu {
+  align-content: center;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  color: #FF0070;
+  font-family: 'IBM Plex mono', sans-serif;
+  grid-row: 1;
+  font-size: 1.125rem;
+  gap: 0.625rem;
+  justify-self: end;
+  align-self: center;
+  flex-direction: column;
+}
+
+
+.header__theme-menu-button {
+  background-color: transparent;
+  border: none;
+  text-transform: lowercase;
+}
+
+.header__theme-menu-button_active {
+  border: 1px solid #FF0070;
+}
+
+.header__theme-menu-button:hover {
+  outline: 1px solid rgb(255 0 112/ 0.6);
+}
+
+.header__theme-menu-button:focus-visible {
+  outline: none;
+  text-decoration: underline;
+}
+
+main {
+  background-color: #000028;
+}
+
+.main-section {
+  display: grid;
+  gap: 1.25rem;
+  margin-bottom: 5rem;
+  padding: 0 1.25rem;
+}
+
+.main-section_type_intro {
+  grid-template-columns: 315px 1fr;
+}
+
+.main-section_title_intro {
+  grid-row: 1 / span 2;
+}
+
+.main-section_type-reasons {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: min-content 1fr;
+}
+
+.main-section__container {
+  display: flex;
+  gap: 0.625rem;
+}
+
+.main-section__container_type_intro {
+  grid-column: 2;
+  flex-direction: column;
+  max-inline-size: auto;
+}
+
+.main-section__paragraf {
+  font: normal 400 1.125rem/130% 'IBM Plex mono', sans-serif;
+  color: #F1B2CE;
+}
+
+.title-tips {
+  align-self: start;
+}
+
+.link__paragraf {
+  --accent-color: #FF0070;
+  color: #F1B2CE;
+  text-shadow: 2px 2px 0 var(--accent-color);
+  text-decoration: none;
+}
+
+.link__paragraf:hover {
+  text-decoration: underline;
+}
+
+.link__paragraf:focus-visible {
+  outline: 1px solid #F1B2CE;
+}
+
+.main-section__container_type-reasons {
+  grid-row: 2;
+  flex-direction: column;
+}
+
+.main-section__title {
+  font: normal bold 1.125rem/130% 'IBM Plex mono', sans-serif;
+  color: #FF0070;
+  grid-column: 1;
+  max-inline-size: 19.6875rem;
+  min-inline-size: 14.75rem;
+}
+
+.subtitle {
+  --title__decor-bg: #FF0070;
+  --title__decor-color_text: #000028;
+  font: normal 400 1.125rem/130% 'IBM Plex mono', sans-serif;
+  background-color: var(--title__decor-bg);
+  color: var(--title__decor-color_text);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: min-content repeat(3, 1fr);
+  gap: 1.25rem;
+  box-sizing: border-box;
+  padding: 0 1.25rem;
+  grid-auto-flow: dense;
+  background-color: #000028;
+  margin-bottom: 5rem;
+}
+
+.gallery__title {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  --title__decor-bg: #FF0070;
+  --title__decor-color_text: #000028;
+  background-color: var(--title__decor-bg);
+  color: var(--title__decor-color_text);
+  font: normal bold 1.125rem/130% 'IBM Plex mono', sans-serif;
+}
+
+.gallery__item {
+  box-sizing: border-box;
+  min-block-size: 16.25rem;
+  margin: 0;
+}
+
+.gallery__image {
+  inline-size: 100%;
+  block-size: 100%;
+  max-block-size: 100%;
+  object-fit: cover;
+}
+
+.gallery__item:nth-child(2) {
+  grid-column: 1 / span 2;
+  grid-row: 2;
+}
+
+.gallery__item:nth-child(3) {
+  grid-column: 3;
+  grid-row: 2 / span 2;
+}
+
+.gallery__item:nth-child(4) {
+  grid-column: 1;
+  grid-row: 3 / span 2;
+}
+
+.gallery__item:nth-child(6) {
+  grid-column: 2 / span 2;
+  grid-row: 4;
+}
+
+.footer {
+  position: relative;
+  block-size: 100vh;
+  min-block-size: 41.75rem;
+  background-color: #000028;
+  align-content: center;
+}
+
+.footer__title {
+  text-shadow: 2px 2px 0 var(--accent-color);
+  justify-self: center;
 }
 
 @media (width <= 375px) {
   .header__paragraf {
-    width: calc(100vw - 20px);
+    width: 100%;
+    justify-self: center;
+    margin: 0;
+  }
+  .header {
+    padding: 0.625rem;
   }
 }
 
@@ -88,7 +304,11 @@
 
 @media (375px < width <= 768px) {
   .header__paragraf {
-    width: 22.75rem;
+    width: min(22.75rem, 100%);
+    justify-self: end;
+  }
+  .header {
+    padding: 1.25rem 1.25rem 1.25rem 0;
   }
 }
 
@@ -100,15 +320,17 @@
 
 @media (width > 768px) {
   .header__paragraf {
-    width: 30.75rem;
+    width: min(30.625rem, 100%);
+    justify-self: end;
   }
-}
-.title-decor {
-  --title__decor-bg: #FF0070;
-  --title__decor-color_text: #000028;
-  background-color: var(--title__decor-bg);
-  color: var(--title__decor-color_text);
-  font: normal bold 1.125rem/130% 'IBM Plex mono', sans-serif;
-  flex-wrap: wrap;
-  grid-row: span 3;
+  .header__theme-menu-list{
+    flex-direction: row;
+    justify-self: center;
+  }
+  .header__theme-menu {
+    align-content: start;
+  }
+  .header {
+    padding: 1.25rem 1.25rem 1.25rem 0;
+  }
 }
