@@ -2,3 +2,28 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+  --background-image: url("../images/cover-image-dark.png");
+  --background-color: #000028;
+  --accent-color: #FF0070;
+  --title__decor-bg: #FF0070;
+  --title__decor-color_text: var(#000028);
+  --title-color: #DB00FF;
+  --color__text-subtitle: #FF0070;
+  --color__text-paragraf:  #F1B2CE;
+  --paragraf__font-size: 1.125rem;
+  --paragraf__line-height: 130%;
+}
+
+@media (width < 768px) {
+  :root {
+  --header__title-font: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  }
+}
+
+@media (width >= 768px) {
+  :root {
+  --header__title-font: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+}
