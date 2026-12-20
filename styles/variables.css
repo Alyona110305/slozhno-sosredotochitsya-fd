@@ -8,7 +8,7 @@
   --background-color: #000028;
   --accent-color: #FF0070;
   --title__decor-bg: #FF0070;
-  --title__decor-color_text: var(#000028);
+  --title__decor-color_text: #000028;
   --title-color: #DB00FF;
   --color__text-subtitle: #FF0070;
   --color__text-paragraf:  #F1B2CE;
@@ -19,11 +19,17 @@
 @media (width < 768px) {
   :root {
   --header__title-font: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --paddings__margins: 0.625rem;
+  --margin-bottom__header-main: 2.5rem;
+  --gap__main: 3.125rem;
   }
 }
 
 @media (width >= 768px) {
   :root {
   --header__title-font: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  --paddings__margins: 1.25rem;
+  --margin-bottom__header-main: 3.75rem;
+  --gap__main: 5rem;
   }
 }
