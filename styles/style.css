@@ -87,7 +87,7 @@ header {
 
 .header__text {
   grid-row: 3;
-  align-self: start;
+  align-self: center;
   justify-self: center;
   max-width: calc(100vw - 1.25rem);
 }
@@ -116,8 +116,8 @@ header {
   color: inherit;
   font: inherit;
   cursor: pointer;
+  border: none;
   background-color: transparent;
-  border: 1px solid transparent;
   text-transform: lowercase;
   align-self: center;
 }
