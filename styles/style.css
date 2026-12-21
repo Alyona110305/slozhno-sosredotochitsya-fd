@@ -302,7 +302,6 @@ main {
   }
 
   .header__theme-menu-list {
-    justify-self: center;
     flex-direction: row;
   }
 
