@@ -17,19 +17,19 @@ header {
   grid-template-columns: 1fr;
   grid-template-rows: 1fr 1fr 1fr;
   align-content: baseline;
-  margin-bottom: var(--margin-bottom__header-main);
-  padding: var(--paddings__margins);
+  margin-bottom: var(--block-spacing);
+  padding: var(--spacing-base);
 }
 
 .rec-badge {
-  display: inline-flex;
+  display: var(--rec-display);
   gap: .625rem;
   position: absolute;
   justify-self: end;
-  color: var(--color__text-subtitle);
-  font-size: var(--paragraf__font-size);
-  top: var(--paddings__margins);
-  right: var(--paddings__margins);
+  color: var(--sub-color);
+  font-size: var(--font-size-base);
+  top: var(--spacing-base);
+  right: var(--spacing-base);
   font-family: 'IBM Plex mono', sans-serif;
 }
 
@@ -43,7 +43,7 @@ header {
   border-radius: 50%;
   box-shadow: 0 0 4px 2px;
   margin: 0.3125rem  0.5625rem 0 0;
-  background-color: var(--color__text-subtitle);
+  background-color: var(--sub-color);
 }
 
 .decorated-zone::before,
@@ -52,27 +52,27 @@ header {
   position: absolute;
   width: 25px;
   height: 25px;
-  border-color: var(--color__text-subtitle);
+  border-color: var(--sub-color);
   border-style: solid;
   pointer-events: none;
 }
 
 .decorated-zone::before {
-  bottom: var(--paddings__margins);
-  left: var(--paddings__margins);
+  bottom: var(--spacing-base);
+  left: var(--spacing-base);
   border-width: 0 0 1px 1px;
 }
 
 .decorated-zone::after {
-  top: var(--paddings__margins);
-  right: var(--paddings__margins);
+  top: var(--spacing-base);
+  right: var(--spacing-base);
   border-width: 1px 1px 0 0;
 }
 
 .title {
   color: var(--title-color);
   font-family: 'IBM Plex mono', sans-serif;
-  font-size: var(--header__title-font);
+  font-size: var(--title-font-size);
   line-height: 82.5%;
   font-weight: bold;
   text-transform: lowercase;
@@ -84,7 +84,7 @@ header {
   justify-self: center;
 }
 
-.header__paragraf {
+.header__text {
   grid-row: 3;
   align-self: center;
   justify-self: center;
@@ -92,9 +92,9 @@ header {
 }
 
 .title-decor {
-  background-color: var(--title__decor-bg);
-  color: var(--title__decor-color_text);
-  font: normal bold var(--paragraf__font-size)/var(--paragraf__line-height) 'IBM Plex mono', sans-serif;
+  background-color: var(--accent-color);
+  color: var(--decor-text-color);
+  font: normal bold var(--font-size-base)/var(--line-height-base) 'IBM Plex mono', sans-serif;
 }
 
 .header__theme-menu {
@@ -103,10 +103,10 @@ header {
 
 .header__theme-menu-list {
   display: flex;
-  color: var(--color__text-subtitle);
+  color: var(--sub-color);
   font-family: 'IBM Plex mono', sans-serif;
   grid-row: 1;
-  font-size: var(--paragraf__font-size);
+  font-size: var(--font-size-base);
   gap: 0.625rem;
   justify-self: end;
   align-self: center;
@@ -120,12 +120,12 @@ header {
 }
 
 .header__theme-menu-button_active {
-  border: 1px solid var(--color__text-subtitle);
+  border: 1px solid var(--sub-color);
   pointer-events: none;
 }
 
 .header__theme-menu-button:hover {
-  outline: 1px solid rgb(from var(--color__text-subtitle) r g b/ 0.4);
+  outline: 1px solid rgb(from var(--sub-color) r g b/ 0.4);
 }
 
 .header__theme-menu-button:focus-visible {
@@ -148,61 +148,61 @@ header {
 main {
   display: grid;
   gap: var(--gap__main);
-  margin-bottom: var(--margin-bottom__header-main);
-  padding: 0 var(--paddings__margins);
+  margin-bottom: var(--block-spacing);
+  padding: 0 var(--spacing-base);
 }
 
-.main-section__container {
+.main-section__card {
   display: flex;
   gap: 0.625rem;
   flex-direction: column;
 }
 
-.main-section__paragraf {
-  font: normal 400 var(--paragraf__font-size)/var(--paragraf__line-height) 'IBM Plex mono', sans-serif;
-  color: var(--color__text-paragraf);
+.main-section__text {
+  font: normal 400 var(--font-size-base)/var(--line-height-base) 'IBM Plex mono', sans-serif;
+  color: var(--text-color);
 }
 
 
-.link__paragraf {
-  color: var(--color__text-paragraf);
+.link {
+  color: var(--text-color);
   text-shadow: 2px 2px 0 var(--accent-color);
   text-decoration: none;
   border-bottom: 1px solid transparent;
 }
 
-.link__paragraf:hover {
+.link:hover {
   border-bottom-color: currentColor; /*Так как ссылка по макету без тени*/
 }
 
-.link__paragraf:focus-visible {
-  outline: 1px solid var(--color__text-paragraf);
+.link:focus-visible {
+  outline: 1px solid var(--text-color);
 }
 
 .main-section__title {
-  font: normal bold var(--paragraf__font-size)/var(--paragraf__line-height) 'IBM Plex mono', sans-serif;
-  color: var(--color__text-subtitle);
+  font: normal bold var(--font-size-base)/var(--line-height-base) 'IBM Plex mono', sans-serif;
+  color: var(--sub-color);
   grid-column: 1;
 }
 
 .subtitle {
-  font: normal 400 var(--paragraf__font-size)/var(--paragraf__line-height) 'IBM Plex mono', sans-serif;
-  background-color: var(--title__decor-bg);
-  color: var(--title__decor-color_text);
+  font: normal 400 var(--font-size-base)/var(--line-height-base) 'IBM Plex mono', sans-serif;
+  background-color: var(--accent-color);
+  color: var(--decor-text-color);
 }
 
 .gallery {
   display: grid;
   grid-template-rows: min-content repeat(5, auto);
-  gap: var(--paddings__margins);
+  gap: var(--spacing-base);
   box-sizing: border-box;
 }
 
  .gallery__title {
   grid-row: 1;
-  background-color: var(--title__decor-bg);
-  color: var(--title__decor-color_text);
-  font: normal bold var(--paragraf__font-size)/var(--paragraf__line-height) 'IBM Plex mono', sans-serif;
+  background-color: var(--accent-color);
+  color: var(--decor-text-color);
+  font: normal bold var(--font-size-base)/var(--line-height-base) 'IBM Plex mono', sans-serif;
 }
 
 .gallery__item {
@@ -236,15 +236,15 @@ main {
    justify-self: flex-start;
    align-self: center;
 }
-  .header__paragraf {
+  .header__text {
     max-width: calc(50% - .625rem);
     justify-self: end;
   }
   .main-section_type_intro,
-  .main-section_type-reasons {
+  .main-section_type_reasons {
     grid-template-columns: 1fr 2fr;
   }
-  .main-section__container_type-reasons {
+  .main-section__container_type_reasons {
     grid-column: 1 / -1;
   }
   .gallery {
@@ -308,17 +308,16 @@ main {
   .main-section__content {
     grid-column: 2 / -1;
   }
-  .main-section_type-reasons {
+  .main-section_type_reasons {
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: min-content 1fr;
   }
-  .main-section__title-reasons {
+  .main-section__title_type_reasons {
     grid-row: 1;
     grid-column: 1;
   }
-  .main-section__container_type-reasons {
+  .main-section__container_type_reasons {
     grid-row: 2;
     grid-column: auto;
   }
-
 }

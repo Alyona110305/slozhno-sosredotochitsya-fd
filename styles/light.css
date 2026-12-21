@@ -12,14 +12,11 @@
   --background-image: url("../images/cover-image-light.png");
   --background-color: #FFF1F7;
   --accent-color: #FF8DCB;
-  --title__decor-bg: #FF8DCB;
-  --title__decor-color_text: #353430;
+  --decor-text-color: #353430;
   --title-color: #FFC2E6;
-  --color__text-subtitle: #353430;
-  --color__text-paragraf:  #353430;
-  .rec-badge {
-    display: none;
-  }
+  --sub-color: #353430;
+  --text-color:  #353430;
+  --rec-display: none;
 }
 
 @media (prefers-color-scheme: light) {
@@ -28,13 +25,10 @@
     --background-image: url("../images/cover-image-light.png");
     --background-color: #FFF1F7;
     --accent-color: #FF8DCB;
-    --title__decor-bg: #FF8DCB;
-    --title__decor-color_text: #353430;
+    --decor-text-color: #353430;
     --title-color: #FFC2E6;
-    --color__text-subtitle: #353430;
-    --color__text-paragraf:  #353430;
-  }
-  .rec-badge {
-    display: none;
+    --sub-color: #353430;
+    --text-color:  #353430;
+    --rec-display: none;
   }
 }

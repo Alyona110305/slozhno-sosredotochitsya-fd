@@ -12,12 +12,9 @@
   --background-image: url("../images/cover-image-dark.png");
   --background-color: #000028;
   --accent-color: #FF0070;
-  --title__decor-bg: #FF0070;
-  --title__decor-color_text: #000028;
+  --decor-text-color: #000028;
   --title-color: #DB00FF;
-  --color__text-subtitle: #FF0070;
-  --color__text-paragraf:  #F1B2CE;
-  .rec-badge {
-    display: inline-flex;
-  }
+  --sub-color: #FF0070;
+  --text-color:  #F1B2CE;
+  --rec-display: inline-flex;
 }
