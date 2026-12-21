@@ -115,7 +115,7 @@ header {
   color: inherit;
   font: inherit;
   cursor: pointer;
-  border: none;
+  border: 1px solid transparent;
   background-color: transparent;
   text-transform: lowercase;
   padding: 0.125rem 0.8125rem;
@@ -301,6 +301,8 @@ main {
   .header__theme-menu {
     justify-self: center;
     align-self: start;
+    left: calc(var(--spacing-base) / 2);
+    position: relative;
   }
 
   .header__theme-menu-list {
