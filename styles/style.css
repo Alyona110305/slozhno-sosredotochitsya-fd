@@ -301,8 +301,6 @@ main {
   .header__theme-menu {
     justify-self: center;
     align-self: start;
-    left: calc(var(--spacing-base) / 2);
-    position: relative;
   }
 
   .header__theme-menu-list {
