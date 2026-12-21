@@ -87,7 +87,7 @@ header {
 
 .header__text {
   grid-row: 3;
-  align-self: center;
+  align-self: end;
   justify-self: center;
   max-width: calc(100vw - 1.25rem);
 }
@@ -109,7 +109,7 @@ header {
   grid-row: 1;
   font-size: var(--font-size-base);
   gap: 0.625rem;
-  justify-self: start;
+  justify-self: end;
   align-self: center;
   flex-direction: column;
 }
@@ -302,6 +302,7 @@ main {
   }
 
   .header__theme-menu-list {
+    justify-self: center;
     flex-direction: row;
   }
 
