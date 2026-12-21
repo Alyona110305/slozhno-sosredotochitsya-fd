@@ -118,7 +118,7 @@ header {
   border: 1px solid transparent;
   background-color: transparent;
   text-transform: lowercase;
-  padding: 0.125rem 0.8125rem;
+  padding: 0 0.8125rem;
   align-self: center;
 }
 
