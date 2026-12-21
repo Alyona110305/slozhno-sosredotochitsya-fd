@@ -115,7 +115,6 @@ header {
   color: inherit;
   font: inherit;
   cursor: pointer;
-  border: 1px solid transparent;
   background-color: transparent;
   text-transform: lowercase;
   padding: 0 0.8125rem;
@@ -305,6 +304,7 @@ main {
 
   .header__theme-menu-list {
     flex-direction: row;
+    gap: 1.25rem;
   }
 
   .main-section_type_intro {
