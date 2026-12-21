@@ -87,7 +87,7 @@ header {
 
 .header__text {
   grid-row: 3;
-  align-self: end;
+  align-self: start;
   justify-self: center;
   max-width: calc(100vw - 1.25rem);
 }
@@ -99,24 +99,25 @@ header {
 }
 
 .header__theme-menu {
-  align-content: center;
+  align-self: center;
+  justify-self: end;
 }
 
 .header__theme-menu-list {
   display: flex;
   color: var(--sub-color);
   font-family: 'IBM Plex mono', sans-serif;
-  grid-row: 1;
   font-size: var(--font-size-base);
   gap: 0.625rem;
-  justify-self: end;
-  align-self: center;
   flex-direction: column;
 }
 
 .header__theme-menu-button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
   background-color: transparent;
-  border: none;
+  border: 1px solid transparent;
   text-transform: lowercase;
   align-self: center;
 }
@@ -298,11 +299,11 @@ main {
 
 @media (width >= 1024px) {
   .header__theme-menu {
-    align-content: start;
+    justify-self: center;
+    align-self: start;
   }
 
   .header__theme-menu-list {
-    justify-self: center;
     flex-direction: row;
   }
 
