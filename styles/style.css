@@ -232,21 +232,26 @@ main {
   header {
     padding-left: 0;
   }
+
   .header__title {
-   justify-self: flex-start;
-   align-self: center;
-}
+    justify-self: flex-start;
+    align-self: center;
+  }
+
   .header__text {
     max-width: calc(50% - .625rem);
     justify-self: end;
   }
+
   .main-section_type_intro,
   .main-section_type_reasons {
     grid-template-columns: 1fr 2fr;
   }
+
   .main-section__container_type_reasons {
     grid-column: 1 / -1;
   }
+
   .gallery {
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: min-content repeat(3, auto);
@@ -302,20 +307,25 @@ main {
   .main-section_type_intro {
     grid-template-columns: repeat(3, 1fr)
   }
-  .main-section__title{
+
+  .main-section__title {
     grid-column: 1;
   }
+
   .main-section__content {
     grid-column: 2 / -1;
   }
+
   .main-section_type_reasons {
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: min-content 1fr;
   }
+
   .main-section__title_type_reasons {
     grid-row: 1;
     grid-column: 1;
   }
+
   .main-section__container_type_reasons {
     grid-row: 2;
     grid-column: auto;
