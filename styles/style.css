@@ -82,6 +82,7 @@ header {
   text-shadow: 4px 4px 0 var(--accent-color);
   grid-row: 2;
   justify-self: center;
+  align-self: center;
 }
 
 .header__text {
@@ -108,7 +109,7 @@ header {
   grid-row: 1;
   font-size: var(--font-size-base);
   gap: 0.625rem;
-  justify-self: end;
+  justify-self: start;
   align-self: center;
   flex-direction: column;
 }
@@ -117,6 +118,7 @@ header {
   background-color: transparent;
   border: none;
   text-transform: lowercase;
+  align-self: center;
 }
 
 .header__theme-menu-button_active {
