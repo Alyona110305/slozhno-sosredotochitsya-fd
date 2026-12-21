@@ -118,6 +118,7 @@ header {
   background-color: transparent;
   text-transform: lowercase;
   padding: 0 0.8125rem;
+  border: none;
   align-self: center;
 }
 
