@@ -132,7 +132,7 @@ header {
 
 .header__theme-menu-button:focus-visible {
   outline: none;
-  text-decoration: underline;
+  border-bottom: 1px solid var(--sub-color);
 }
 
 .main-section {
@@ -149,7 +149,7 @@ header {
 
 main {
   display: grid;
-  gap: var(--gap__main);
+  gap: var(--gap-main);
   margin-bottom: var(--block-spacing);
   padding: 0 var(--spacing-base);
 }
@@ -202,9 +202,6 @@ main {
 
  .gallery__title {
   grid-row: 1;
-  background-color: var(--accent-color);
-  color: var(--decor-text-color);
-  font: normal bold var(--font-size-base)/var(--line-height-base) 'IBM Plex mono', sans-serif;
 }
 
 .gallery__item {
