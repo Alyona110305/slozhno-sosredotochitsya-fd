@@ -72,7 +72,7 @@ header {
   color: var(--title-color);
   font-family: 'IBM Plex mono', sans-serif;
   font-size: var(--title-font-size);
-  line-height: 82.5%;
+  line-height: .825;
   font-weight: bold;
   text-transform: lowercase;
 }
@@ -88,7 +88,6 @@ header {
   grid-row: 3;
   align-self: center;
   justify-self: center;
-  max-width: calc(100vw - 1.25rem);
 }
 
 .title-decor {
@@ -117,8 +116,8 @@ header {
   cursor: pointer;
   background-color: transparent;
   text-transform: lowercase;
-  padding: 0 0.8125rem;
-  border: none;
+  padding: .5px 13px;
+  border: 1px solid transparent;
   align-self: center;
 }
 
@@ -175,7 +174,7 @@ main {
 }
 
 .link:hover {
-  border-bottom-color: currentColor; /*Так как ссылка по макету без тени*/
+  border-bottom-color: currentColor;
 }
 
 .link:focus-visible {
